@@ -1,0 +1,17 @@
+<svg width="900" height="86" viewBox="0 0 900 86" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Footer Banner">
+  <defs>
+    <linearGradient id="fGrad" x1="0" y1="0" x2="900" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="52%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect width="900" height="86" rx="12"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#fClip)">
+    <rect width="900" height="86" fill="url(#fGrad)"/>
+    <path d="M0 32 C190 64 360 6 560 36 C710 58 820 18 900 30 L900 0 L0 0 Z" fill="#0f172a" fill-opacity="0.22"/>
+    <text x="450" y="54" text-anchor="middle" fill="#e0f2fe" font-size="13.5" font-weight="500" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" letter-spacing="0.5">Crafted with care · Local-First · Open &amp; Reliable</text>
+  </g>
+</svg>

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:0284c7&height=210&section=header&text=Hi%2C%20I'm%20baiheyuan2233&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Build%20Practical%20Tools%20%C2%B7%20Desktop%2C%20Mobile%20%26%20Web&descSize=16&descAlignY=62&animation=fadeIn" width="100%" alt="Header Banner" />
+<img src="./assets/header-banner.svg" width="100%" alt="Hi, I'm baiheyuan2233" />
 
 <a href="https://github.com/baiheyuan2233">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=%E5%AE%9E%E7%94%A8%E5%90%91%E8%B7%A8%E5%B9%B3%E5%8F%B0%E5%B7%A5%E5%85%B7+%C2%B7+%E6%9C%AC%E5%9C%B0%E4%BC%98%E5%85%88%E9%9A%90%E7%A7%81%E5%BA%94%E7%94%A8;Desktop+%C2%B7+Android+%C2%B7+Web+%C2%B7+AI+Workflow;Simple%2C+reliable%2C+and+built+to+work+offline" alt="Typing SVG" />
@@ -22,7 +22,7 @@
 
 ### 👋 关于我 · About Me
 
-专注于**轻量、可靠、本地优先（Local-First）**的实用软件与效率工具开发，偏好「离线可用、数据自主可控、开箱即用」的设计思路。
+专注于 <b>轻量、可靠、本地优先（Local-First）</b> 的实用软件与效率工具开发，偏好「离线可用、数据自主可控、开箱即用」的设计思路。
 
 - 🔐 **隐私与本地应用**：构建跨端统一加密逻辑的密码管理工具，不依赖云端即可完成多端备份迁移
 - 🖥️ **桌面端与效率工作台**：开发面向 Windows 的桌面应用与 AI 辅助分析、自动化工作流工具
@@ -85,5 +85,5 @@
 </p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:0284c7&height=96&section=footer" width="100%" alt="Footer Banner" />
+  <img src="./assets/footer-banner.svg" width="100%" alt="Footer Banner" />
 </div>

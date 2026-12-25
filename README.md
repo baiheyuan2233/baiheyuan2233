@@ -20,17 +20,17 @@
 
 ---
 
-### 👋 关于我 · About Me
+### 关于我 · About Me
 
 专注于 <b>轻量、可靠、本地优先（Local-First）</b> 的实用软件与效率工具开发，偏好「离线可用、数据自主可控、开箱即用」的设计思路。
 
-- 🔐 **隐私与本地应用**：构建跨端统一加密逻辑的密码管理工具，不依赖云端即可完成多端备份迁移
-- 🖥️ **桌面端与效率工作台**：开发面向 Windows 的桌面应用与 AI 辅助分析、自动化工作流工具
-- ⚙️ **自动化备份与工程脚本**：编写可靠的文件校验、增量同步与自动化脚本，减少重复操作
+- **隐私与本地应用**：构建跨端统一加密逻辑的密码管理工具，不依赖云端即可完成多端备份迁移
+- **桌面端与效率工作台**：开发面向 Windows 的桌面应用与 AI 辅助分析、自动化工作流工具
+- **自动化备份与工程脚本**：编写可靠的文件校验、增量同步与自动化脚本，减少重复操作
 
 ---
 
-### 🛠️ 技术栈 · Tech Stack
+### 技术栈 · Tech Stack
 
 <div align="center">
 
@@ -57,17 +57,17 @@
 
 ---
 
-### 🚀 代表项目 · Featured Project
+### 代表项目 · Featured Project
 
 <table>
   <tr>
     <td width="100%">
-      <h4>🔐 <a href="https://github.com/baiheyuan2233/password-vault">password-vault（密码箱）</a> · <code>v4.3.3</code></h4>
+      <h4><a href="https://github.com/baiheyuan2233/password-vault">password-vault（密码箱）</a> · <code>v4.3.3</code></h4>
       <p>面向 <b>Android、Windows 与浏览器</b> 的本地加密密码管理应用。三端共享相同的本地加密逻辑，零云同步，支持加密备份导出与跨设备恢复。</p>
       <ul>
-        <li>🌐 <b>在线网页版</b>：<a href="https://baiheyuan2233.github.io/password-vault/">https://baiheyuan2233.github.io/password-vault/</a></li>
-        <li>📦 <b>多端安装包</b>：<a href="https://github.com/baiheyuan2233/password-vault/releases/tag/v4.3.3">Android APK · Windows EXE · Web ZIP</a></li>
-        <li>✨ <b>核心特性</b>：随机密码生成规则、密码健康检查、回收站、历史快照与版本存档</li>
+        <li><b>在线网页版</b>：<a href="https://baiheyuan2233.github.io/password-vault/">https://baiheyuan2233.github.io/password-vault/</a></li>
+        <li><b>多端安装包</b>：<a href="https://github.com/baiheyuan2233/password-vault/releases/tag/v4.3.3">Android APK · Windows EXE · Web ZIP</a></li>
+        <li><b>核心特性</b>：随机密码生成规则、密码健康检查、回收站、历史快照与版本存档</li>
       </ul>
     </td>
   </tr>
@@ -75,7 +75,7 @@
 
 ---
 
-### 📊 数据概览 · GitHub Analytics
+### 数据概览 · GitHub Analytics
 
 > 以下统计卡片由本仓库的 GitHub Actions 每日自动生成，直接托管于仓库内，稳定加载。
 

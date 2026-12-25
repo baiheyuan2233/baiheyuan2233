@@ -1,0 +1,14 @@
+<svg width="495" height="195" viewBox="0 0 495 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Most Used Languages">
+  <defs>
+    <clipPath id="lang-bar-clip">
+      <rect x="26" y="58" width="443" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="494" height="194" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <text x="26" y="36" fill="#58a6ff" font-size="17" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">Top Languages (Public Repos)</text>
+  <rect x="26" y="58" width="443" height="10" rx="5" fill="#21262d"/>
+  <g clip-path="url(#lang-bar-clip)">
+    <rect x="26.0" y="58" width="214.9" height="10" fill="#f1e05a"/><rect x="240.9" y="58" width="65.6" height="10" fill="#b07219"/><rect x="306.4" y="58" width="47.4" height="10" fill="#178600"/><rect x="353.8" y="58" width="43.4" height="10" fill="#563d7c"/><rect x="397.2" y="58" width="41.2" height="10" fill="#e34c26"/><rect x="438.4" y="58" width="24.4" height="10" fill="#3572A5"/>
+  </g>
+  <circle cx="31" cy="94" r="5" fill="#f1e05a"/><text x="44" y="98" fill="#c9d1d9" font-size="13" font-family="Segoe UI, Ubuntu, sans-serif">JavaScript</text><text x="231" y="98" text-anchor="end" fill="#8b949e" font-size="12.5" font-family="Segoe UI, Ubuntu, sans-serif">48.5%</text><circle cx="259" cy="94" r="5" fill="#b07219"/><text x="272" y="98" fill="#c9d1d9" font-size="13" font-family="Segoe UI, Ubuntu, sans-serif">Java</text><text x="459" y="98" text-anchor="end" fill="#8b949e" font-size="12.5" font-family="Segoe UI, Ubuntu, sans-serif">14.8%</text><circle cx="31" cy="122" r="5" fill="#178600"/><text x="44" y="126" fill="#c9d1d9" font-size="13" font-family="Segoe UI, Ubuntu, sans-serif">C#</text><text x="231" y="126" text-anchor="end" fill="#8b949e" font-size="12.5" font-family="Segoe UI, Ubuntu, sans-serif">10.7%</text><circle cx="259" cy="122" r="5" fill="#563d7c"/><text x="272" y="126" fill="#c9d1d9" font-size="13" font-family="Segoe UI, Ubuntu, sans-serif">CSS</text><text x="459" y="126" text-anchor="end" fill="#8b949e" font-size="12.5" font-family="Segoe UI, Ubuntu, sans-serif">9.8%</text><circle cx="31" cy="150" r="5" fill="#e34c26"/><text x="44" y="154" fill="#c9d1d9" font-size="13" font-family="Segoe UI, Ubuntu, sans-serif">HTML</text><text x="231" y="154" text-anchor="end" fill="#8b949e" font-size="12.5" font-family="Segoe UI, Ubuntu, sans-serif">9.3%</text><circle cx="259" cy="150" r="5" fill="#3572A5"/><text x="272" y="154" fill="#c9d1d9" font-size="13" font-family="Segoe UI, Ubuntu, sans-serif">Python</text><text x="459" y="154" text-anchor="end" fill="#8b949e" font-size="12.5" font-family="Segoe UI, Ubuntu, sans-serif">5.5%</text>
+</svg>

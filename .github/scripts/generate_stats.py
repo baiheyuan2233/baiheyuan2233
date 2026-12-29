@@ -64,6 +64,7 @@ def fetch_public_stats():
 
     return {
         "login": user.get("login", OWNER),
+        "display_name": user.get("name") or user.get("login", OWNER),
         "followers": user.get("followers", 0),
         "following": user.get("following", 0),
         "public_repos": public_repos,
@@ -75,7 +76,7 @@ def fetch_public_stats():
 
 
 def render_stats_svg(stats: dict) -> str:
-    login = html.escape(stats["login"])
+    login = html.escape(stats.get("display_name") or stats["login"])
     updated = html.escape(stats["updated"])
     rows = [
         ("Public Projects", str(stats["public_repos"]), "#58a6ff"),

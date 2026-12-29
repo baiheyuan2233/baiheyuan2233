@@ -1,17 +1,12 @@
-<svg width="900" height="86" viewBox="0 0 900 86" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Footer Banner">
+<svg width="960" height="72" viewBox="0 0 960 72" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="winton colophon">
   <defs>
-    <linearGradient id="fGrad" x1="0" y1="0" x2="900" y2="86" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0f172a"/>
-      <stop offset="52%" stop-color="#1d4ed8"/>
-      <stop offset="100%" stop-color="#0284c7"/>
+    <linearGradient id="fBrass" x1="200" y1="0" x2="760" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C4A56A" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C4A56A" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#C4A56A" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="fClip">
-      <rect width="900" height="86" rx="12"/>
-    </clipPath>
   </defs>
-  <g clip-path="url(#fClip)">
-    <rect width="900" height="86" fill="url(#fGrad)"/>
-    <path d="M0 32 C190 64 360 6 560 36 C710 58 820 18 900 30 L900 0 L0 0 Z" fill="#0f172a" fill-opacity="0.22"/>
-    <text x="450" y="54" text-anchor="middle" fill="#e0f2fe" font-size="13.5" font-weight="500" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" letter-spacing="0.5">Crafted with care · Local-First · Open &amp; Reliable</text>
-  </g>
+  <rect x="0.5" y="0.5" width="959" height="71" rx="8" fill="#0C0D10" stroke="#25272E"/>
+  <rect x="200" y="18" width="560" height="1" fill="url(#fBrass)"/>
+  <text x="480" y="45" text-anchor="middle" fill="#969188" font-size="12" font-weight="400" font-family="Georgia, 'Times New Roman', serif" letter-spacing="1.6">QUIET SYSTEMS · HONEST MEASUREMENT · LOCAL-FIRST CRAFT</text>
 </svg>

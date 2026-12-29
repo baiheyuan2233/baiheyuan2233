@@ -1,25 +1,68 @@
-<svg width="900" height="210" viewBox="0 0 900 210" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hi, I'm winton">
+<svg width="960" height="240" viewBox="0 0 960 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="winton">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="210" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0f172a"/>
-      <stop offset="52%" stop-color="#1d4ed8"/>
-      <stop offset="100%" stop-color="#0284c7"/>
+    <linearGradient id="obsidianBg" x1="0" y1="0" x2="960" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0C0F"/>
+      <stop offset="55%" stop-color="#111318"/>
+      <stop offset="100%" stop-color="#0D0E12"/>
     </linearGradient>
-    <linearGradient id="waveGrad1" x1="0" y1="120" x2="900" y2="210" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.35"/>
+    <linearGradient id="brassLine" x1="120" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C4A56A" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C4A56A" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#C4A56A" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="cardClip">
-      <rect width="900" height="210" rx="14"/>
+    <clipPath id="frameClip">
+      <rect x="0.5" y="0.5" width="959" height="239" rx="10"/>
     </clipPath>
   </defs>
-  <g clip-path="url(#cardClip)">
-    <rect width="900" height="210" fill="url(#bgGrad)"/>
-    <circle cx="110" cy="44" r="78" fill="#38bdf8" fill-opacity="0.08"/>
-    <circle cx="790" cy="56" r="110" fill="#93c5fd" fill-opacity="0.09"/>
-    <path d="M0 154 C180 116 320 192 500 156 C680 120 790 176 900 144 L900 210 L0 210 Z" fill="url(#waveGrad1)"/>
-    <path d="M0 176 C220 146 390 202 610 170 C740 152 835 182 900 168 L900 210 L0 210 Z" fill="#0f172a" fill-opacity="0.28"/>
-    <text x="450" y="96" text-anchor="middle" fill="#ffffff" font-size="40" font-weight="700" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" letter-spacing="0.4">Hi, I&apos;m winton</text>
-    <text x="450" y="136" text-anchor="middle" fill="#dbeafe" font-size="17" font-weight="500" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" letter-spacing="0.6">Build Practical Tools · Desktop, Mobile &amp; Web</text>
+  <g clip-path="url(#frameClip)">
+    <rect x="0.5" y="0.5" width="959" height="239" rx="10" fill="url(#obsidianBg)" stroke="#25272E"/>
+    <rect x="16" y="16" width="928" height="208" rx="6" stroke="#1D1F25" stroke-width="1"/>
+    <!-- Subtle editorial catalog index -->
+    <text x="48" y="48" fill="#7D786F" font-size="10.5" font-weight="500" font-family="Consolas, 'Courier New', monospace" letter-spacing="2.4">FOLIO · NO. 01</text>
+    <text x="912" y="48" text-anchor="end" fill="#7D786F" font-size="10.5" font-weight="500" font-family="Consolas, 'Courier New', monospace" letter-spacing="2.2">GITHUB.COM / BAIHEYUAN2233</text>
+    <!-- Centered monograph title -->
+    <text x="480" y="114" text-anchor="middle" fill="#EAE4D9" font-size="46" font-weight="400" font-family="Georgia, 'Times New Roman', serif" letter-spacing="2.5">winton</text>
+    <rect x="260" y="132" width="440" height="1" fill="url(#brassLine)"/>
+    <text x="480" y="160" text-anchor="middle" fill="#A59F94" font-size="14" font-weight="400" font-family="'Segoe UI', Helvetica, Arial, sans-serif" letter-spacing="2.0">SYSTEMS · SIGNAL &amp; ML · HARDWARE REVERSE ENGINEERING</text>
+    <!-- Subtle monochrome piano-key cadence along bottom edge -->
+    <g opacity="0.55">
+      <rect x="312" y="198" width="12" height="26" fill="#23252C"/>
+      <rect x="328" y="198" width="12" height="26" fill="#23252C"/>
+      <rect x="344" y="198" width="12" height="26" fill="#23252C"/>
+      <rect x="360" y="198" width="12" height="26" fill="#23252C"/>
+      <rect x="376" y="198" width="12" height="26" fill="#23252C"/>
+      <rect x="392" y="198" width="12" height="26" fill="#23252C"/>
+      <rect x="408" y="198" width="12" height="26" fill="#23252C"/>
+      <rect x="424" y="198" width="12" height="26" fill="#23252C"/>
+      <rect x="440" y="198" width="12" height="26" fill="#23252C"/>
+      <rect x="456" y="198" width="12" height="26" fill="#23252C"/>
+      <rect x="472" y="198" width="12" height="26" fill="#C4A56A" fill-opacity="0.65"/>
+      <rect x="488" y="198" width="12" height="26" fill="#23252C"/>
+      <rect x="504" y="198" width="12" height="26" fill="#23252C"/>
+      <rect x="520" y="198" width="12" height="26" fill="#23252C"/>
+      <rect x="536" y="198" width="12" height="26" fill="#23252C"/>
+      <rect x="552" y="198" width="12" height="26" fill="#23252C"/>
+      <rect x="568" y="198" width="12" height="26" fill="#23252C"/>
+      <rect x="584" y="198" width="12" height="26" fill="#23252C"/>
+      <rect x="600" y="198" width="12" height="26" fill="#23252C"/>
+      <rect x="616" y="198" width="12" height="26" fill="#23252C"/>
+      <rect x="632" y="198" width="12" height="26" fill="#23252C"/>
+      <!-- Black key accents -->
+      <rect x="321" y="198" width="8" height="15" fill="#0B0C0F"/>
+      <rect x="337" y="198" width="8" height="15" fill="#0B0C0F"/>
+      <rect x="369" y="198" width="8" height="15" fill="#0B0C0F"/>
+      <rect x="385" y="198" width="8" height="15" fill="#0B0C0F"/>
+      <rect x="401" y="198" width="8" height="15" fill="#0B0C0F"/>
+      <rect x="433" y="198" width="8" height="15" fill="#0B0C0F"/>
+      <rect x="449" y="198" width="8" height="15" fill="#0B0C0F"/>
+      <rect x="481" y="198" width="8" height="15" fill="#0B0C0F"/>
+      <rect x="497" y="198" width="8" height="15" fill="#0B0C0F"/>
+      <rect x="513" y="198" width="8" height="15" fill="#0B0C0F"/>
+      <rect x="545" y="198" width="8" height="15" fill="#0B0C0F"/>
+      <rect x="561" y="198" width="8" height="15" fill="#0B0C0F"/>
+      <rect x="593" y="198" width="8" height="15" fill="#0B0C0F"/>
+      <rect x="609" y="198" width="8" height="15" fill="#0B0C0F"/>
+      <rect x="625" y="198" width="8" height="15" fill="#0B0C0F"/>
+    </g>
   </g>
 </svg>

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header-banner.svg" width="100%" alt="Hi, I'm baiheyuan2233" />
+<img src="./assets/header-banner.svg?v=2" width="100%" alt="Hi, I'm winton" />
 
 <a href="https://github.com/baiheyuan2233">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=%E5%AE%9E%E7%94%A8%E5%90%91%E8%B7%A8%E5%B9%B3%E5%8F%B0%E5%B7%A5%E5%85%B7+%C2%B7+%E6%9C%AC%E5%9C%B0%E4%BC%98%E5%85%88%E9%9A%90%E7%A7%81%E5%BA%94%E7%94%A8;Desktop+%C2%B7+Android+%C2%B7+Web+%C2%B7+AI+Workflow;Simple%2C+reliable%2C+and+built+to+work+offline" alt="Typing SVG" />
@@ -89,7 +89,7 @@
 > 以下统计卡片由本仓库的 GitHub Actions 每日自动生成，直接托管于仓库内，稳定加载。
 
 <p align="center">
-  <img src="./assets/profile-stats.svg" width="49%" alt="GitHub Overview" />
+  <img src="./assets/profile-stats.svg?v=2" width="49%" alt="winton GitHub Overview" />
   <img src="./assets/top-languages.svg" width="49%" alt="Top Languages" />
 </p>
 

@@ -57,11 +57,20 @@
 
 ---
 
-### 代表项目 · Featured Project
+### 代表项目 · Featured Projects
 
 <table>
   <tr>
-    <td width="100%">
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/baiheyuan2233/cua-worker-mcp">cua-worker-mcp</a> · <code>v0.4.1</code></h4>
+      <p>面向 <b>Windows 10/11</b> 的高速视觉桌面子 Agent MCP 服务器，零第三方 npm 依赖，一次配置适配 DeepSeek Harness、Codex 与 Antigravity。</p>
+      <ul>
+        <li><b>流式视觉内核</b>：DeepSeek 原生 <code>/responses</code> 增量执行、<code>kept(w, h)</code> 无损尺寸与 <code>show_press</code> / <code>look_closer</code> 局部高清纠偏</li>
+        <li><b>精确桌面控制</b>：自编译 Win32 <code>HWND</code> 精确置顶与 <code>SendInput</code> 兜底、画面停稳检测</li>
+        <li><b>人机协同续跑</b>：遇登录或人机验证不绕过，自动弹出原生 WinForms 置顶弹窗保活并原地续跑</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
       <h4><a href="https://github.com/baiheyuan2233/password-vault">password-vault（密码箱）</a> · <code>v4.3.3</code></h4>
       <p>面向 <b>Android、Windows 与浏览器</b> 的本地加密密码管理应用。三端共享相同的本地加密逻辑，零云同步，支持加密备份导出与跨设备恢复。</p>
       <ul>

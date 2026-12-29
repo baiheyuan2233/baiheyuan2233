@@ -6,11 +6,8 @@
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=baiheyuan2233&label=VIEWS&color=16181d&style=flat-square" alt="Profile Views" />
-  <a href="https://baiheyuan2233.github.io/password-vault/">
-    <img src="https://img.shields.io/badge/LIVE_WEB-%E5%AF%86%E7%A0%81%E7%AE%B1_v4.3.3-16181d?style=flat-square&labelColor=0C0D10&color=C4A56A" alt="Live App" />
-  </a>
   <a href="https://github.com/baiheyuan2233?tab=repositories">
-    <img src="https://img.shields.io/badge/DISCIPLINE-SYSTEMS_%C2%B7_ML_%C2%B7_HARDWARE-16181d?style=flat-square&labelColor=0C0D10" alt="Focus" />
+    <img src="https://img.shields.io/badge/DISCIPLINE-SYSTEMS_%C2%B7_ML_%C2%B7_HARDWARE-16181d?style=flat-square&labelColor=0C0D10&color=C4A56A" alt="Focus" />
   </a>
 </p>
 
@@ -20,7 +17,7 @@
 
 ### Notes on Practice
 
-专注构建 **本地优先（Local-First）、可验证且贴近物理与系统边界** 的软件与工具链。方向覆盖 **Windows 桌面自动化代理、应用逆向与界面增强、声学与光学测量反演、材料科学表格机器学习**，以及 **嵌入式固件与协议分析**。
+I build local-first, verifiable software close to system, signal, and hardware boundaries — spanning Windows desktop automation agents, runtime application inspection, acoustic and optical inverse problems, tabular machine learning for materials science, and embedded firmware analysis.
 
 ---
 
@@ -28,13 +25,12 @@
 
 | Project | Domain | Summary | Stack |
 | --- | --- | --- | --- |
-| **[relay-cua](https://github.com/baiheyuan2233/relay-cua)** | Desktop Agent / MCP | 接力式 Windows 视觉桌面子 Agent MCP 服务器，支持 DeepSeek `/responses` 流式增量执行、42x42 无损定位、Win32 精确置顶与原生置顶人工接管弹窗 | `Node.js` · `C#` · `Win32` |
-| **[ghostswitch](https://github.com/baiheyuan2233/ghostswitch)** | Desktop Engineering | Windows 全盘软件技术栈识别、只读隐私红绿灯体检、CDP 实时界面定制与内存级 Win32 窗口增强控制台 | `TypeScript` · `React` · `CDP` |
-| **[doppler-acoustic-loc](https://github.com/baiheyuan2233/doppler-acoustic-loc)** | Acoustic Geolocation | 螺旋桨飞机多普勒声学定位与多源证据融合引擎（CPA 航段弯曲度收敛、时偏解耦、双事件检验与 A–E 分级闸门） | `Python` · `Signal` · `ADS-B` |
-| **[glass-ceramics-phase-ml](https://github.com/baiheyuan2233/glass-ceramics-phase-ml)** | Materials Informatics | 微晶玻璃 13 晶相多标签预测基线审计、泄漏修复、物理化学特征工程及 TabPFN/TabICL/GBDT 融合优化 | `Python` · `Tabular ML` |
-| **[ad7260s-disc-lab](https://github.com/baiheyuan2233/ad7260s-disc-lab)** | Hardware / Optics | SONY AD-7260S 光驱伺服示波、3D 盘面扫描与免刷机 RAM 热态 Mode1/2048 已封盘外圈激光刻图工具集 | `Python` · `SCSI` · `V850ES` |
-| **[flymodem-m1-workbench](https://github.com/baiheyuan2233/flymodem-m1-workbench)** | Embedded / RTOS | 飞猫 M1（ASR1803 / ThreadX）脱敏固件段解析脚本与本地信号/拨号状态 Web 监控台 | `Python` · `ARM` · `HTML` |
-| **[password-vault](https://github.com/baiheyuan2233/password-vault)** | Local-First App | Android、Windows 与浏览器三端统一本地加密密码箱，支持加密备份迁移与 [在线网页版](https://baiheyuan2233.github.io/password-vault/) | `JavaScript` · `Java` · `C#` |
+| **[relay-cua](https://github.com/baiheyuan2233/relay-cua)** | Desktop Agent / MCP | Relay-style Windows vision sub-agent MCP server with DeepSeek `/responses` streaming, lossless 42x42 grounding, Win32 `HWND` focus fallback, and native human handoff | `Node.js` · `C#` · `Win32` |
+| **[ghostswitch](https://github.com/baiheyuan2233/ghostswitch)** | Desktop Engineering | Windows desktop app discovery, read-only privacy audit, live CDP interface customization, and in-memory Win32 window enhancer console | `TypeScript` · `React` · `CDP` |
+| **[doppler-acoustic-loc](https://github.com/baiheyuan2233/doppler-acoustic-loc)** | Acoustic Geolocation | Aircraft propeller Doppler localization and multi-source evidence fusion pipeline with windowed bend filtering, inflection-time decoupling, and A–E verification gates | `Python` · `Signal` · `ADS-B` |
+| **[glass-ceramics-phase-ml](https://github.com/baiheyuan2233/glass-ceramics-phase-ml)** | Materials Informatics | Leakage audit, physicochemical feature engineering, and GroupCV benchmarking across Random Forest variants, TabPFN, TabICL, and GBDT stacking for 13 glass-ceramic phases | `Python` · `Tabular ML` |
+| **[ad7260s-disc-lab](https://github.com/baiheyuan2233/ad7260s-disc-lab)** | Hardware / Optics | SONY AD-7260S optical drive servo telemetry, 3D disc profilometry, and flashless RAM-state Mode1/2048 outer-track laser engraving toolkit | `Python` · `SCSI` · `V850ES` |
+| **[flymodem-m1-workbench](https://github.com/baiheyuan2233/flymodem-m1-workbench)** | Embedded / RTOS | Sanitized ASR1803 / ThreadX firmware section analysis scripts and local signal/dial-up web monitoring console for Flymodem M1 | `Python` · `ARM` · `HTML` |
 
 ---
 
